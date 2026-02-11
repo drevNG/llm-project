@@ -1,0 +1,3 @@
+Virtual memory allows a computer to use more memory than is physically available
+by using disk storage as an extension of RAM. Pages are swapped in and out
+as needed by the operating system.
